@@ -1,0 +1,13 @@
+Practical 05
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+Write programs to create and manage processes using fork(), exec() and wait(). Study parent-child relationships and process lifecycle in Linux.
+
+Description:
+fork() creates a child process, exec() replaces the child's program with another one, and wait() makes the parent wait until the child finishes.
+
+Files: fork_demo.c, exec_demo.c, wait_demo.c
+Full practical with screenshots: Practical05.pdf

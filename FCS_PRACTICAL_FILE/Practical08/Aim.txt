@@ -1,0 +1,13 @@
+Practical 08
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing and command help.
+
+Description:
+Created a small folder structure, then copied, moved, viewed and removed files and used help commands.
+
+Files: commands.sh
+Full practical with screenshots: Practical08.pdf

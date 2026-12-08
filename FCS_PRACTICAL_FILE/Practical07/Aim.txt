@@ -1,0 +1,13 @@
+Practical 07
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+To understand the basic concepts of version control and perform Git operations such as repository creation, staging, committing and viewing commit history.
+
+Description:
+A Git repository is created, files are staged and committed, changes are compared and the commit history is viewed.
+
+Files: commands.sh
+Full practical with screenshots: Practical07.pdf

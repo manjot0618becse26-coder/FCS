@@ -1,0 +1,13 @@
+Practical 03
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+Execute directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
+
+Description:
+Used commands to check the current directory, change directories, create nested directories and remove empty ones.
+
+Files: commands.sh
+Full practical with screenshots: Practical03.pdf

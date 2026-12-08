@@ -1,0 +1,13 @@
+Practical 02
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+Basic commands of Linux OS: navigation (ls, cd), file manipulation (cp, mv, rm), viewing (cat, less), whereis, whatis and their options.
+
+Description:
+Used terminal commands to move between directories, copy, rename and delete files, view file contents and find information about commands.
+
+Files: commands.sh
+Full practical with screenshots: Practical02.pdf

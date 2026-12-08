@@ -1,0 +1,13 @@
+Practical 11
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on it.
+
+Description:
+An Ubuntu virtual machine is created on Google Cloud Compute Engine and basic Linux commands are run on it through SSH.
+
+Files: commands.sh
+Full practical with screenshots: Practical11.pdf

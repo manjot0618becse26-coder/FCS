@@ -1,0 +1,13 @@
+Practical 09
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+Description:
+A local repository is connected to GitHub. Changes are pushed, the repository is cloned and updates are pulled back.
+
+Files: commands.sh
+Full practical with screenshots: Practical09.pdf

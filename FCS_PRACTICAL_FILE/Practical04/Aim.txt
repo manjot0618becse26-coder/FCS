@@ -1,0 +1,13 @@
+Practical 04
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+Execute basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
+
+Description:
+These commands show details of the user and system, switch users or privileges, give help and control the terminal.
+
+Files: commands.sh
+Full practical with screenshots: Practical04.pdf

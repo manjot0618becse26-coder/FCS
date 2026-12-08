@@ -1,0 +1,13 @@
+Practical 13
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+To analyse system performance by monitoring CPU, memory, disk activity and processes using top, htop, vmstat, iostat and free.
+
+Description:
+Each monitoring command is run to observe how the computer is using its CPU, memory, disk and processes.
+
+Files: commands.sh
+Full practical with screenshots: Practical13.pdf

@@ -1,0 +1,13 @@
+Practical 06
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+Implement Linux memory management commands (free, vmstat) and memory allocation system calls (malloc, sbrk). Analyse how memory is allocated and used by processes.
+
+Description:
+free and vmstat show memory usage. The programs show how the heap grows with sbrk() and how malloc() allocates small and large blocks of memory.
+
+Files: sbrk_demo.c, malloc_demo.c, memory_usage_demo.c
+Full practical with screenshots: Practical06.pdf

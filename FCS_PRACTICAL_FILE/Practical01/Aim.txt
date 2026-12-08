@@ -1,0 +1,13 @@
+Practical 01
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+a) Installation, configuration and customisation of Linux. b) Introduction to the GCC compiler: basics, compilation and execution of a program. c) Time stamping and automating execution using a makefile.
+
+Description:
+Linux is installed on a VirtualBox virtual machine. GCC is then used to compile and run a C program. A Makefile builds a program made of several files and recompiles only what has changed.
+
+Files: hello.c, main.c, calc.h, Makefile, add.c, sub.c, mul.c
+Full practical with screenshots: Practical01.pdf

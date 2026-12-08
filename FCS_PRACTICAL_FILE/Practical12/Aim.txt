@@ -1,0 +1,13 @@
+Practical 12
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+To understand virtualization by creating and using a virtual machine.
+
+Description:
+Oracle VirtualBox is used to create an Ubuntu virtual machine, where basic Linux commands are performed.
+
+Files: commands.sh
+Full practical with screenshots: Practical12.pdf

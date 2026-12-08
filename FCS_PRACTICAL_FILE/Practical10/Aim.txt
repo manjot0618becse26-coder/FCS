@@ -1,0 +1,13 @@
+Practical 10
+Subject: Fundamentals of Computer Science (26CSE0107)
+Name: Manjot Singh
+Roll No: 2610990618
+
+Aim:
+To understand the cloud computing service models IaaS, PaaS and SaaS and perform a simple cloud-based activity.
+
+Description:
+IaaS rents infrastructure such as a virtual machine, PaaS gives a platform to build and run apps, and SaaS gives ready-to-use software online.
+
+Files: commands.sh
+Full practical with screenshots: Practical10.pdf
